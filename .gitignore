@@ -1,5 +1,7 @@
 main.c
 my_putchar.c
+star
+.gitignore
 
 # Ignorer les fichiers temporaires de l’éditeur
 *.swp
